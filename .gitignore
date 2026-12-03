@@ -1,0 +1,10 @@
+node_modules/
+dist/
+test-output/
+*.log
+.DS_Store
+.env
+__pycache__/
+tests/tmp/
+tools/province/cache/
+tools/province/decoded/

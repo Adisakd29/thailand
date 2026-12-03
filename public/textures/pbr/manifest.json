@@ -1,0 +1,261 @@
+{
+ "source": "Poly Haven (https://polyhaven.com)",
+ "license": "CC0 1.0 Universal (public domain)",
+ "format": "KTX2 / Basis Universal ETC1S with mipmaps",
+ "sets": {
+  "asphalt": {
+   "id": "asphalt_02",
+   "name": "Asphalt 02",
+   "url": "https://polyhaven.com/a/asphalt_02",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "sizeM": 3.000000238418579,
+   "use": "ถนนลาดยาง",
+   "files": {
+    "diff_1k": {
+     "file": "textures/pbr/asphalt_diff_1k.ktx2",
+     "bytes": 199807
+    },
+    "diff_2k": {
+     "file": "textures/pbr/asphalt_diff_2k.ktx2",
+     "bytes": 781221
+    },
+    "nor_1k": {
+     "file": "textures/pbr/asphalt_nor_1k.ktx2",
+     "bytes": 229230
+    },
+    "nor_2k": {
+     "file": "textures/pbr/asphalt_nor_2k.ktx2",
+     "bytes": 928315
+    },
+    "arm_1k": {
+     "file": "textures/pbr/asphalt_arm_1k.ktx2",
+     "bytes": 235683
+    },
+    "arm_2k": {
+     "file": "textures/pbr/asphalt_arm_2k.ktx2",
+     "bytes": 928261
+    }
+   }
+  },
+  "concrete_road": {
+   "id": "concrete_floor_02",
+   "name": "Concrete Floor 02",
+   "url": "https://polyhaven.com/a/concrete_floor_02",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "sizeM": 2,
+   "use": "ซอยคอนกรีต / ลานคอนกรีต",
+   "files": {
+    "diff_1k": {
+     "file": "textures/pbr/concrete_road_diff_1k.ktx2",
+     "bytes": 202910
+    },
+    "diff_2k": {
+     "file": "textures/pbr/concrete_road_diff_2k.ktx2",
+     "bytes": 787217
+    },
+    "nor_1k": {
+     "file": "textures/pbr/concrete_road_nor_1k.ktx2",
+     "bytes": 193045
+    },
+    "nor_2k": {
+     "file": "textures/pbr/concrete_road_nor_2k.ktx2",
+     "bytes": 782041
+    },
+    "arm_1k": {
+     "file": "textures/pbr/concrete_road_arm_1k.ktx2",
+     "bytes": 188648
+    },
+    "arm_2k": {
+     "file": "textures/pbr/concrete_road_arm_2k.ktx2",
+     "bytes": 754121
+    }
+   }
+  },
+  "pavement": {
+   "id": "checkered_pavement_tiles",
+   "name": "Checkered Pavement Tiles",
+   "url": "https://polyhaven.com/a/checkered_pavement_tiles",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "sizeM": 2,
+   "use": "ทางเท้าปูกระเบื้อง",
+   "files": {
+    "diff_1k": {
+     "file": "textures/pbr/pavement_diff_1k.ktx2",
+     "bytes": 176492
+    },
+    "diff_2k": {
+     "file": "textures/pbr/pavement_diff_2k.ktx2",
+     "bytes": 673535
+    },
+    "nor_1k": {
+     "file": "textures/pbr/pavement_nor_1k.ktx2",
+     "bytes": 7011
+    },
+    "nor_2k": {
+     "file": "textures/pbr/pavement_nor_2k.ktx2",
+     "bytes": 269917
+    },
+    "arm_1k": {
+     "file": "textures/pbr/pavement_arm_1k.ktx2",
+     "bytes": 166057
+    },
+    "arm_2k": {
+     "file": "textures/pbr/pavement_arm_2k.ktx2",
+     "bytes": 642462
+    }
+   }
+  },
+  "concrete": {
+   "id": "brushed_concrete",
+   "name": "Brushed Concrete ",
+   "url": "https://polyhaven.com/a/brushed_concrete",
+   "authors": [
+    "Dario Barresi",
+    "Dimitrios Savva"
+   ],
+   "sizeM": 2.5,
+   "use": "ขอบทาง เสา คอนกรีต",
+   "files": {
+    "diff_1k": {
+     "file": "textures/pbr/concrete_diff_1k.ktx2",
+     "bytes": 180891
+    },
+    "diff_2k": {
+     "file": "textures/pbr/concrete_diff_2k.ktx2",
+     "bytes": 699312
+    },
+    "nor_1k": {
+     "file": "textures/pbr/concrete_nor_1k.ktx2",
+     "bytes": 200027
+    },
+    "nor_2k": {
+     "file": "textures/pbr/concrete_nor_2k.ktx2",
+     "bytes": 778496
+    },
+    "arm_1k": {
+     "file": "textures/pbr/concrete_arm_1k.ktx2",
+     "bytes": 196078
+    },
+    "arm_2k": {
+     "file": "textures/pbr/concrete_arm_2k.ktx2",
+     "bytes": 788050
+    }
+   }
+  },
+  "grass": {
+   "id": "leafy_grass",
+   "name": "Leafy Grass",
+   "url": "https://polyhaven.com/a/leafy_grass",
+   "authors": [
+    "Charlotte Baglioni"
+   ],
+   "sizeM": 2,
+   "use": "สนามหญ้า เกาะกลาง",
+   "files": {
+    "diff_1k": {
+     "file": "textures/pbr/grass_diff_1k.ktx2",
+     "bytes": 236134
+    },
+    "diff_2k": {
+     "file": "textures/pbr/grass_diff_2k.ktx2",
+     "bytes": 923770
+    },
+    "nor_1k": {
+     "file": "textures/pbr/grass_nor_1k.ktx2",
+     "bytes": 285660
+    },
+    "nor_2k": {
+     "file": "textures/pbr/grass_nor_2k.ktx2",
+     "bytes": 1115401
+    },
+    "arm_1k": {
+     "file": "textures/pbr/grass_arm_1k.ktx2",
+     "bytes": 221239
+    },
+    "arm_2k": {
+     "file": "textures/pbr/grass_arm_2k.ktx2",
+     "bytes": 837328
+    }
+   }
+  },
+  "roof_metal": {
+   "id": "corrugated_iron",
+   "name": "Corrugated Iron",
+   "url": "https://polyhaven.com/a/corrugated_iron",
+   "authors": [
+    "Jenelle van Heerden",
+    "Dimitrios Savva"
+   ],
+   "sizeM": 1.1200000047683716,
+   "use": "หลังคาสังกะสี/เมทัลชีท",
+   "files": {
+    "diff_1k": {
+     "file": "textures/pbr/roof_metal_diff_1k.ktx2",
+     "bytes": 184396
+    },
+    "diff_2k": {
+     "file": "textures/pbr/roof_metal_diff_2k.ktx2",
+     "bytes": 711122
+    },
+    "nor_1k": {
+     "file": "textures/pbr/roof_metal_nor_1k.ktx2",
+     "bytes": 203346
+    },
+    "nor_2k": {
+     "file": "textures/pbr/roof_metal_nor_2k.ktx2",
+     "bytes": 804797
+    },
+    "arm_1k": {
+     "file": "textures/pbr/roof_metal_arm_1k.ktx2",
+     "bytes": 166443
+    },
+    "arm_2k": {
+     "file": "textures/pbr/roof_metal_arm_2k.ktx2",
+     "bytes": 580475
+    }
+   }
+  },
+  "plaster": {
+   "id": "painted_plaster_wall",
+   "name": "Painted Plaster Wall",
+   "url": "https://polyhaven.com/a/painted_plaster_wall",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "sizeM": 2,
+   "use": "ผนังปูนฉาบทาสี (รายละเอียดผิว)",
+   "files": {
+    "diff_1k": {
+     "file": "textures/pbr/plaster_diff_1k.ktx2",
+     "bytes": 170749
+    },
+    "diff_2k": {
+     "file": "textures/pbr/plaster_diff_2k.ktx2",
+     "bytes": 675815
+    },
+    "nor_1k": {
+     "file": "textures/pbr/plaster_nor_1k.ktx2",
+     "bytes": 195365
+    },
+    "nor_2k": {
+     "file": "textures/pbr/plaster_nor_2k.ktx2",
+     "bytes": 805612
+    },
+    "arm_1k": {
+     "file": "textures/pbr/plaster_arm_1k.ktx2",
+     "bytes": 120645
+    },
+    "arm_2k": {
+     "file": "textures/pbr/plaster_arm_2k.ktx2",
+     "bytes": 525393
+    }
+   }
+  }
+ }
+}

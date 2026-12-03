@@ -1,0 +1,22 @@
+[
+ {
+  "area": "paknam",
+  "pairs": 379,
+  "worstErrPct": 0.0047,
+  "longestPair": {
+   "realM": 2554.95,
+   "gameM": 2554.97,
+   "errCm": 1.9
+  }
+ },
+ {
+  "area": "bangpu",
+  "pairs": 368,
+  "worstErrPct": 0.0042,
+  "longestPair": {
+   "realM": 3172.43,
+   "gameM": 3172.46,
+   "errCm": 2.7
+  }
+ }
+]
